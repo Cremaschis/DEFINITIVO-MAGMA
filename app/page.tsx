@@ -27,11 +27,11 @@ export default function HomePage() {
           <ScrollHint />
           <ProductSectionLight />
           <VideoBreakSection />
-          <InlineCTALight label="Pedí tu pack →" href="#bundles" />
+          <InlineCTALight label="Pedí tu pack →" href="#ritual" />
           <UseCasesSectionLight />
           <MarqueeBannerLight />
           <ComparisonSectionLight />
-          <InlineCTALight label="Quiero MAGMA →" href="#bundles" />
+          <InlineCTALight label="Quiero MAGMA →" href="#ritual" />
           <FAQSectionLight />
           <FinalCTASectionLight />
         </div>
